@@ -1,26 +1,18 @@
 <div align="center">
 
-<br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.svg">
-  <img alt="ThaniNutpam — தனித்தமிழில் தனிநுட்பம்" src="./assets/logo-light.svg" width="460">
+  <img alt="ThaniNutpam — தனித்தமிழில் தனிநுட்பம்" src="./assets/logo-light.svg" width="240">
 </picture>
 
-<br><br>
+<br>
 
 <sub><b>PURE TAMIL TECHNOLOGY &nbsp;·&nbsp; தனித்தமிழில் தனிநுட்பம்</b></sub>
 
 <br><br>
 
-<a href="mailto:thaninutpam@gmail.com">
-  <img src="https://img.shields.io/badge/Email-thaninutpam%40gmail.com-124191?style=flat-square&logo=gmail&logoColor=white" alt="Email ThaniNutpam">
-</a>
-&nbsp;
-<a href="https://github.com/ThaniNutpam">
-  <img src="https://img.shields.io/badge/GitHub-%40ThaniNutpam-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub ThaniNutpam">
-</a>
+<a href="mailto:thaninutpam@gmail.com"><img src="https://img.shields.io/badge/Email-thaninutpam%40gmail.com-124191?style=flat-square&logo=gmail&logoColor=white" alt="Email ThaniNutpam"></a>&nbsp;&nbsp;<a href="https://github.com/ThaniNutpam"><img src="https://img.shields.io/badge/GitHub-%40ThaniNutpam-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub ThaniNutpam"></a>
 
 <br><br>
 
@@ -88,7 +80,5 @@
 <div align="center">
 
 <sub>தனிநுட்பம் &nbsp;·&nbsp; <a href="mailto:thaninutpam@gmail.com">thaninutpam@gmail.com</a> &nbsp;·&nbsp; Built in the open</sub>
-
-<br><br>
 
 </div>
