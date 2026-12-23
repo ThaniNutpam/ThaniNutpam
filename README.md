@@ -59,22 +59,6 @@
 
 <br>
 
-<div align="center">
-
-<h3>எங்கள் நிறங்கள்</h3>
-
-<table>
-  <tr>
-    <td align="center"><strong>செவ்வியல் நீலம்</strong><br><code>#124191</code></td>
-    <td align="center"><strong>தூய வெண்மை</strong><br><code>#FFFFFF</code></td>
-    <td align="center"><strong>அடர் கருநீலம்</strong><br><code>#0F172A</code></td>
-  </tr>
-</table>
-
-<br>
-
-</div>
-
 ---
 
 <div align="center">
